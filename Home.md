@@ -1,4 +1,4 @@
-# Welcome to the “Space-Repetition” wiki!
+# Welcome to the “Spaced-Repetition” wiki!
 * This application allows students to create “decks” of “flashcards” and track progress during dynamic study sessions reviewing what they’ve learned about various subjects in order to increase the effectiveness of retention and comprehension.
 
 ## 📉THEORETICAL RATIONALE:
