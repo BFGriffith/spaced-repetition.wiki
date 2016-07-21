@@ -1,9 +1,8 @@
-# PRESENTATION OUTLINE:
 ## RATIONALE:
 * This application allows students to create “decks” of “flashcards” and track progress during dynamic study sessions reviewing what they’ve learned about various subjects in order to increase the effectiveness of retention and comprehension.
   * 10000 hours
   * brain-hack
-  * pomodoro
+  * Pomodoro technique
 
 ## TECH-STACK:
 * `node.js`
@@ -25,7 +24,7 @@
 * subject, deck, and card creation
 * study-session
 
-## STRETCH goals:
+## STRETCH-GOALS:
 * timer functionality with momentJS in an aside during study-sessions
   * notification reminders with momentJS
   * node mailer setup to email reminders
